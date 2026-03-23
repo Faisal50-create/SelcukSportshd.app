@@ -1,0 +1,38 @@
+<footer id="contact">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>The Selcuksportshd App</h3>
+                <p>SelçukSports izle canlı spor yayınları, TV kanalları, film ve dizileri HD kalitede ücretsiz izleyin. SelçukSports APK indir ve hemen kullan!</p>
+                <div class="social-links">
+                    {{ range .Site.Params.social }}
+                    <a href="{{ .url }}" aria-label="{{ .name }}" rel="nofollow"><i class="fab fa-{{ .icon }}"></i></a>
+                    {{ end }}
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Legal</h3>
+                <ul class="footer-links">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/privacy">Gizlilik Politikası</a></li>
+                    <li><a href="/terms">Hizmet Şartları</a></li>
+                    <li><a href="/contact">Bize Ulaşın</a></li>
+                    <li><a href="/dmca">DMCA</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <ul class="footer-links">
+                    <li><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></li>
+                    <li><a href="/request-content">Request Content</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; {{ now.Year }} {{ .Site.Title }}. Tüm hakları saklıdır.</p>
+        </div>
+    </div>
+</footer>

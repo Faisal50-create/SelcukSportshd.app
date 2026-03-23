@@ -1,0 +1,48 @@
+baseURL = "https://selcuksportshd.app"
+title = "SelçukSports"
+languageCode = "tr-tr"
+defaultContentLanguage = "tr"
+theme = "Mango"
+
+[params]
+  # SEO Parameters
+  tagline = "SelçukSports – Tüm Spor ve Eğlence Tek Uygulamada!"
+  author = "SelçukSports Ekibi"
+  twitter_handle = "selcuksports"
+  
+  # App Parameters
+  app_version = "v2.0.3.0"
+  app_size = "28 MB"
+  update_date = "Mart 2026"
+  downloads = "500K+"
+  rating = "4.4"
+  active_users = "50K+"
+  
+  # Contact
+  email = "Selcuksportsapp@gmail.com"
+  
+  # Open Graph Default Image
+  og_image = "/images/selcuksports-og-image.jpg"
+
+[menu]
+  [[menu.main]]
+  name = "Home"
+  url = "/"
+  weight = 1
+[[menu.main]]
+    name = "Başlangıç"
+    url = ""
+    weight = 4
+  [[menu.main]]
+    name = "İndir"
+    url = "#download"
+    weight = 1
+  [[menu.main]]
+    name = "Özellikler"
+    url = "#features"
+    weight = 2
+  [[menu.main]]
+    name = "SSS"
+    url = "#faq"
+    weight = 3
+  
